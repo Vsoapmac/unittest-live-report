@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "unittest-live-report"
+version = "0.1.0"
+description = "A unittest result that writes its HTML report while your tests are still running"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Vsoapmac", email = "49892459+Vsoapmac@users.noreply.github.com" }]
+keywords = [
+    "unittest",
+    "testing",
+    "test-report",
+    "html-report",
+    "live-report",
+    "test-automation",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Software Development :: Quality Assurance",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Vsoapmac/unittest-live-report"
+Repository = "https://github.com/Vsoapmac/unittest-live-report"
+Issues = "https://github.com/Vsoapmac/unittest-live-report/issues"
+Changelog = "https://github.com/Vsoapmac/unittest-live-report/releases"
+
+[tool.hatch.build.targets.wheel]
+# 报告模板 / 样式 / 脚本都在这个包目录里, 会随包一起打进去, 不需要额外配 package-data
+packages = ["src/unittest_live_report"]
+
+[tool.hatch.build.targets.sdist]
+exclude = [".venv", "output", "dist", ".pytest_cache", "**/__pycache__"]
