@@ -1,5 +1,7 @@
 # unittest-live-report
 
+[中文文档](https://vsoapmac.github.io/unittest-live-report/) · [English documentation](https://vsoapmac.github.io/unittest-live-report/en/)
+
 A `unittest` result that writes its HTML report **while your tests run**, one card
 per test case, straight into a single self-contained file.
 
