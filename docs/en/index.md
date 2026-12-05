@@ -1,18 +1,10 @@
 ---
-layout: default
+layout: swiss
 title: unittest-live-report
 lang: en
+permalink: /en/
+lead: Write a report card as each unittest test finishes. See results without waiting for the whole suite.
 ---
-
-<nav aria-label="Documentation language">
-  <a data-language-switch href="{{ '/' | relative_url }}" lang="zh-CN" hreflang="zh-CN">中文</a> /
-  <span aria-current="page">English</span>
-</nav>
-<script src="{{ '/assets/language.js' | relative_url }}" defer></script>
-
-# unittest-live-report
-
-[Introduction](#intro) · [Installation](#install) · [Quick start](#quick-start) · [How to use each API](#api-reference)
 
 ## Introduction {#intro}
 

@@ -1,18 +1,9 @@
 ---
-layout: default
+layout: swiss
 title: unittest-live-report
 lang: zh-CN
+lead: 每跑完一条 unittest 用例，就写入一张 HTML 报告卡片。不必等整套测试结束。
 ---
-
-<nav aria-label="文档语言">
-  <span aria-current="page">中文</span> /
-  <a data-language-switch href="{{ '/en/' | relative_url }}" lang="en" hreflang="en">English</a>
-</nav>
-<script src="{{ '/assets/language.js' | relative_url }}" defer></script>
-
-# unittest-live-report
-
-[简介](#intro) · [安装](#install) · [快速上手](#quick-start) · [API 用法](#api-reference)
 
 ## 简介 {#intro}
 
